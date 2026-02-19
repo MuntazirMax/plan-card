@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #f7f7ff;
+    font-family: "Montserrat", sans-serif;
+
+    /* --Found in the original File-- */
+    /* width: 80%;
+    max-width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-x: hidden; */
+}
+header{
+    padding: 30px 0px;
+    display: block;
+    justify-content: center;
+    text-align: center;
+}
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.left-card{
+    box-shadow: -5px 5px 15px 1px rgba(0, 0, 0, 0.1);
+    width: 270px;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid #fff;
+}
+.left-card:hover{
+    transform: translateY(-15px);
+    border: 3px solid gainsboro;
+}
+.main-card{
+    box-shadow: -5px 5px 15px 1px rgba(0, 0, 0, 0.1);
+    width: 320px;
+    min-height: 550px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(135deg, rgb(163, 168, 240) 0%, rgb(105, 111, 221) 100%);
+    border-radius: 10px;
+    border: 3px solid rgb(105, 111, 221);
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+.main-card:hover{
+    border: 3px solid gold;
+    transform: translateY(-25px);
+}
+.right-card{
+    cursor: pointer;
+    box-shadow: -5px 5px 15px 1px rgba(0, 0, 0, 0.1);
+    width: 270px;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    border: 2px solid #fff;
+}
+.right-card:hover{
+    transform: translatey(-15px );
+    border: 3px solid gray;
+}
+#pack{
+    color: gray;
+    font-size: 16.5px;
+    padding: 20px 10px;
+}
+#price{
+    padding: 20px 10px;
+    font-size: 22px;
+    color: black;
+    border-bottom: 2px solid hsla(240, 8%, 85%, 0.582);
+}
+#offers{
+    font-size: 16.5px;
+    color: gray;
+    border-bottom: 2px solid hsla(240, 8%, 85%, 0.582);
+    padding: 20px 20px;
+}
+#btn{
+    background: linear-gradient(135deg, rgb(163, 168, 240) 0%, rgb(105, 111, 221) 100%);
+    margin-top: 40px;
+    width: 200px;
+    height: 39px;
+    border: 1px solid transparent;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+#btn:hover{
+    background: #fff;
+    color: rgb(105, 111, 221);
+    border: 1px solid rgb(105, 111, 221);
+}
+.pack{
+    color: #fff;
+    font-size: 16.5px;
+    padding: 20px 10px;
+    cursor: all-scroll;
+}
+.price{
+    color: #fff;
+    padding: 20px 10px;
+    font-size: 22px;
+    border-bottom: 2px solid hsla(240, 8%, 85%, 0.582);
+}
+.offers{
+    font-size: 16.5px;
+    color: #fff;
+    border-bottom: 2px solid hsla(240, 8%, 85%, 0.582);
+    padding: 20px 20px;
+}
+.btn{
+    background: #fff;
+    margin-top: 60px;
+    width: 200px;
+    height: 39px;
+    border: 1px solid transparent;
+    color:rgb(105, 111, 221);
+    font-weight: 600;
+    border-radius: 10px;
+}
+.btn:hover{
+    background: linear-gradient(135deg, rgb(163, 168, 240) 0%, rgb(105, 111, 221) 100%);
+    color: #fff;
+    border: 1px solid #fff;
+}
